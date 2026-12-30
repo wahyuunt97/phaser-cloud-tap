@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cloud Tap live</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/display.css">
+</head>
+<body>
+  <main>
+    <div id="air">
+      <div id="film" aria-hidden="true"></div>
+      <div id="tags"></div>
+    </div>
+    <p id="caption" role="status">Connecting to the game</p>
+  </main>
+  <aside>
+    <header>
+      <h1>Cloud Tap</h1>
+      <div id="qr" role="img" aria-label="QR code that opens the game"></div>
+      <div>
+        <p class="scan">Scan to play</p>
+        <p id="url"></p>
+        <p id="now"></p>
+        <a href="/?booth">Play on this laptop</a>
+      </div>
+    </header>
+    <section>
+      <h2>Today</h2>
+      <p id="pro" hidden></p>
+      <ol id="top"></ol>
+      <p id="empty" hidden>No scores yet today. The first run takes the top spot.</p>
+    </section>
+    <p class="legal">Fan-made hackathon project. Not affiliated with or endorsed by Cloud9 or JetBrains.</p>
+  </aside>
+  <script type="module" src="/display.js"></script>
+</body>
+</html>

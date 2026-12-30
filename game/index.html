@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#00aeef">
+  <title>Cloud Tap</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/game.css">
+</head>
+<body>
+  <main id="stage">
+    <div id="canvas" aria-hidden="true"></div>
+
+    <div id="hud" hidden>
+      <div class="hud-row"><span id="lives" role="img" aria-label="3 lives left"></span><span id="score">0</span></div>
+      <p id="wave"></p>
+      <p id="combo"></p>
+      <p id="call"></p>
+    </div>
+
+    <section id="join" class="panel">
+      <h1>Cloud Tap</h1>
+      <p id="with-gyro" hidden>Move your phone to aim the ring. Tap to shoot the flying clouds, and hold fire on everything else.</p>
+      <p id="no-gyro">Tap when a flying cloud crosses the ring. Hold fire on everything else.</p>
+      <form id="join-form">
+        <label for="name">Your name</label>
+        <input id="name" name="name" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+        <p id="join-error" class="error" role="alert"></p>
+        <button type="submit">Play</button>
+      </form>
+      <div id="aim-offer" hidden>
+        <a id="aim-link">Aim by moving your phone</a>
+        <p>Your browser will warn that the connection is not private. That is this laptop's own certificate. Open the details and continue.</p>
+      </div>
+      <p class="legal">Fan-made hackathon project. Not affiliated with or endorsed by Cloud9 or JetBrains.</p>
+    </section>
+
+    <section id="queue" class="panel" hidden>
+      <h2 id="queue-title"></h2>
+      <p id="queue-text"></p>
+      <button id="ready" type="button" hidden>I'm ready</button>
+      <button id="leave" type="button" class="quiet">Leave the line</button>
+    </section>
+
+    <section id="result" class="panel" hidden>
+      <h2>Your score</h2>
+      <p id="final"></p>
+      <p id="rank" role="status"></p>
+      <dl id="stats"></dl>
+      <button id="again" type="button">Play again</button>
+    </section>
+
+    <button id="sound" type="button" class="quiet" aria-pressed="true">Sound on</button>
+    <p id="offline" role="status" hidden>Connection lost. Trying again.</p>
+  </main>
+  <script type="module" src="/game.js"></script>
+</body>
+</html>
