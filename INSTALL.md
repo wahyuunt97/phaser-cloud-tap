@@ -36,7 +36,7 @@ A black Terminal window opens, then your browser shows the big screen.
 
 A black window opens, then your browser shows the big screen.
 
-The Windows package has not been tested on a Windows computer yet. If something fails, please [open an issue](https://github.com/wahyuunt97/phaser-cloud-tap/issues) with the text from the black window.
+If something fails, please [open an issue](https://github.com/wahyuunt97/phaser-cloud-tap/issues) with the text from the black window.
 
 ## 3. Play
 

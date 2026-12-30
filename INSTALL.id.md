@@ -36,7 +36,7 @@ Jendela Terminal hitam terbuka, lalu browser menampilkan layar besar.
 
 Jendela hitam terbuka, lalu browser menampilkan layar besar.
 
-Paket Windows belum pernah diuji di komputer Windows. Kalau gagal, [buat issue](https://github.com/wahyuunt97/phaser-cloud-tap/issues) berisi tulisan dari jendela hitam.
+Kalau gagal, [buat issue](https://github.com/wahyuunt97/phaser-cloud-tap/issues) berisi tulisan dari jendela hitam.
 
 ## 3. Main
 
