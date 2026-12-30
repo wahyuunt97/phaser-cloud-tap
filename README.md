@@ -16,6 +16,18 @@ The screenshots use simulated players.
 
 **Status:** playable prototype with placeholder art.
 
+## Download and play
+
+No install needed. Download the zip for your computer, unzip it, and double-click the start file.
+
+| Your computer | Download | Start file |
+|---|---|---|
+| Mac with Apple chip (M1 or newer) | [cloud-tap-mac-apple-silicon.zip](https://github.com/wahyuunt97/phaser-cloud-tap/releases/latest/download/cloud-tap-mac-apple-silicon.zip) | `start.command` |
+| Mac with Intel chip | [cloud-tap-mac-intel.zip](https://github.com/wahyuunt97/phaser-cloud-tap/releases/latest/download/cloud-tap-mac-intel.zip) | `start.command` |
+| Windows 64-bit | [cloud-tap-windows.zip](https://github.com/wahyuunt97/phaser-cloud-tap/releases/latest/download/cloud-tap-windows.zip) | `start.bat` |
+
+Step by step, with what to do about security warnings: [INSTALL.md](INSTALL.md) (Bahasa Indonesia: [INSTALL.id.md](INSTALL.id.md)).
+
 ## How to play
 
 1. Open the game on your phone and type a name.
@@ -27,7 +39,7 @@ The screenshots use simulated players.
 - Without a motion sensor, the ring stays in the middle and you tap when a cloud crosses it.
 - 10 people play at once. The others wait in line.
 
-## Run it
+## Run from source
 
 Needs Node 20 or later.
 
